@@ -1,0 +1,21 @@
+set,source,family,nist_level,pk_bytes,sk_bytes,sig_bytes,keygen_median_ms,sign_median_ms,verify_median_ms
+ours-Tiny,"ours (Python, toy)",UOV,none (toy),513,36,9,4.8149,1.7473,0.291
+ours-Medium,"ours (Python, toy)",UOV,none (toy),1200,64,12,12.3673,4.6459,0.6639
+ours-Large,"ours (Python, toy)",UOV,none (toy),2325,100,15,52.3234,18.7902,1.3153
+ours-Prime,"ours (Python, toy)",UOV,none (toy),1487,80,15,10.0274,4.5509,0.7302
+MAYO-1,liboqs (C),MAYO,1,1420,24,454,0.1741,0.5967,0.1967
+MAYO-2,liboqs (C),MAYO,1,4912,24,186,0.1077,0.2965,0.0648
+MAYO-3,liboqs (C),MAYO,3,2986,32,681,0.348,1.0529,0.4124
+MAYO-5,liboqs (C),MAYO,5,5554,40,964,0.8345,2.5585,0.5979
+OV-Is,liboqs (C),UOV,1,412160,348704,96,2.1448,0.0487,0.0626
+OV-Ip,liboqs (C),UOV,1,278432,237896,128,1.2182,0.0454,0.06
+OV-III,liboqs (C),UOV,3,1225440,1044320,200,6.985,0.1282,0.2772
+OV-V,liboqs (C),UOV,5,2869440,2436704,260,19.3912,0.3446,0.6431
+OV-Is-pkc,liboqs (C),UOV,1,66576,348704,96,1.923,0.0446,0.1245
+OV-Ip-pkc,liboqs (C),UOV,1,43576,237896,128,1.1889,0.0452,0.1054
+OV-III-pkc,liboqs (C),UOV,3,189232,1044320,200,6.9381,0.1266,0.4336
+OV-V-pkc,liboqs (C),UOV,5,446992,2436704,260,18.7644,0.2277,0.9017
+OV-Is-pkc-skc,liboqs (C),UOV,1,66576,32,96,2.0275,1.32,0.1271
+OV-Ip-pkc-skc,liboqs (C),UOV,1,43576,32,128,1.1954,0.8089,0.1057
+OV-III-pkc-skc,liboqs (C),UOV,3,189232,32,200,6.8762,4.3353,0.4267
+OV-V-pkc-skc,liboqs (C),UOV,5,446992,32,260,19.4024,9.8032,0.9008
